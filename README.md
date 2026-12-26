@@ -23,7 +23,3 @@ I build LLM applications and agentic systems, with **Java and Spring Boot** at t
 | **Frontend** | React, Zustand, TanStack Table / Query, Vite, React Hook Form |
 | **Architecture** | Hexagonal, onion, microkernel, modular monolith, microservices, Feature-Sliced Design, micro-frontends, ADRs |
 | **Data & cloud** | PostgreSQL, Oracle, Liquibase, Databricks, Azure, Docker, Kubernetes, CI/CD (Azure DevOps, GitHub Actions, GitLab CI) |
-
-## Spoken languages
-
-Ukrainian (native) · Polish (C2) · English (C1)
